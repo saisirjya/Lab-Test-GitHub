@@ -1,1 +1,7 @@
-hello
+Hello, my name is Sai sirjya.
+I am a student interested in learning programming and GitHub.
+
+Skills:
+- C programming
+- Basic Git & GitHub
+- Problem solving
